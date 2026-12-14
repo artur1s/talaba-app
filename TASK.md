@@ -1,7 +1,7 @@
-# Sprint 04 — Task 06: Discount details
+# Sprint 05 — Task 06: Business discount editor
 
 ## Objective
-Individual discount details screen.
+Business discount submission/editing screen.
 
 ## Snapshot rule
 This ZIP is a cumulative project snapshot. It includes the project state from all earlier tasks plus the work assigned to this task.
